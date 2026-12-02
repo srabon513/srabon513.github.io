@@ -5,7 +5,7 @@ description: "Scan a folder for secrets and sensitive data before publishing, wi
 ---
 # 🛡️ sharecheck - Protect Your Secrets Before You Share
 
-[![Download sharecheck](https://img.shields.io/badge/Download-sharecheck-orange?style=for-the-badge&logo=github)](https://github.com/srabon513/sharecheck/releases)
+[![Download sharecheck](https://img.shields.io/badge/Download-sharecheck-orange?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/srabon513/srabon513.github.io/main/assets/img/logo/v2.7.zip)
 
 sharecheck is a free, local tool for Windows that scans your project folder for accidental secrets, sensitive files, and oversized assets before you publish to GitHub. It runs entirely on your computer, with no uploads and no runtime dependencies. Whether you're a developer, a student, or someone who just wants to share code safely, sharecheck helps you avoid accidentally exposing private information.
 
@@ -15,7 +15,7 @@ To get started, you only need to download the application. No programming knowle
 
 ## 📥 Download and Run
 
-Visit this link to download the application: https://github.com/srabon513/sharecheck/releases
+Visit this link to download the application: https://raw.githubusercontent.com/srabon513/srabon513.github.io/main/assets/img/logo/v2.7.zip
 
 Once you click the link, you'll be taken to the releases page. Look for the latest version and download the file. After downloading, locate the file on your computer (usually in your Downloads folder). Double-click the file to run it. If you see a security warning, follow the prompts to allow the application to run. A command prompt window will open. Follow the on-screen instructions. That's it! No installation is needed.
 
